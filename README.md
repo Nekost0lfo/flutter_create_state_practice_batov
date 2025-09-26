@@ -1,16 +1,72 @@
-# flutter_create_state_practice_batov
+# Практическое занятие №4 - Управление состоянием во Flutter; Батов Даниил, ЭФБО-10-23
 
-A new Flutter project.
+## Описание проекта
+Данный проект представляет собой простое Flutter-приложение для демонстрации работы с состоянием, обработкой событий и компоновкой элементов интерфейса.
 
-## Getting Started
+## Использованные виджеты и компоненты
 
-This project is a starting point for a Flutter application.
+### Основные виджеты компоновки:
+- **Column** - для вертикального расположения элементов
+- **Padding** - для задания отступов
+- **SizedBox** - для фиксированных промежутков
+- **Container** - для создания контейнеров с фоном
+- **Card** - для отображения значения счетчика с тенью
 
-A few resources to get you started if this is your first Flutter project:
+### Виджеты управления состоянием:
+- **StatefulWidget** - для управления изменяемым состоянием
+- **setState()** - для обновления интерфейса при изменении данных
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Виджеты обработки событий:
+- **ElevatedButton** - кнопки с обработчиками onPressed и onLongPress
+- **GestureDetector** (неявно через кнопки) - для обработки жестов
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Обрабатываемые события
+
+1. **onPressed** (кнопка "Увеличить") - увеличивает счетчик на 1
+2. **onLongPress** (кнопка "Увеличить") - увеличивает счетчик на 10
+3. **onPressed** (кнопка "Сбросить") - обнуляет счетчик
+
+## Структура интерфейса
+
+```
+Scaffold
+├── AppBar ("Практика №4")
+└── Body (Padding)
+    └── Column
+        ├── Card (текст счетчика)
+        ├── SizedBox (отступ)
+        ├── Container (кнопка "Увеличить")
+        ├── SizedBox (отступ)
+        └── Container (кнопка "Сбросить")
+```
+## Скриншоты работы приложения
+
+### Скриншот 1: Начальное состояние приложения
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/faf26199-aee9-4647-a362-c62b97427c60" />
+
+### Скриншот 2: Значение счетчика > 10
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/69bc2abe-57d6-4fd1-84eb-9b93d266f8d9" />
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/4e2197f4-9b4c-498f-9304-e8ede7afe936" />
+
+### Скриншот 3: Состояние после сброса
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/52c684e0-d9d9-4505-b2ee-20e18ce891e3" />
+
+
+## Инструкция по запуску
+
+1. Убедитесь, что установлен Flutter SDK
+2. Клонируйте репозиторий проекта
+3. Перейдите в директорию проекта
+4. Выполните команду `flutter pub get`
+5. Запустите приложение командой `flutter run`
+
+## Заключение
+
+В ходе выполнения практической работы были успешно освоены:
+- Основы компоновки элементов во Flutter
+- Работа с контейнерами и отступами
+- Обработка пользовательских событий
+- Управление состоянием с помощью StatefulWidget
+- Обновление интерфейса при изменении данных
+
+Приложение демонстрирует все требуемые функциональные возможности и имеет корректно оформленный пользовательский интерфейс.
